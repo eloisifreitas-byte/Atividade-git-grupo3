@@ -1,4 +1,9 @@
 eloisi freitas da silva 
 Estudante do IFRN cursando inform tica. 
 Atualiza‡Æo teste
+<<<<<<< HEAD
 Linha adicionada por lorrany 
+=======
+Linha adicionada por eloisi 
+>>>>>>> 43a4fd539791b3b4e2470fd5212c5307a9f0b911
+linha adicionada por lorrany 
