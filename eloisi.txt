@@ -5,5 +5,9 @@ Atualiza‡Æo teste
 Linha adicionada por lorrany 
 =======
 Linha adicionada por eloisi 
+<<<<<<< HEAD
 >>>>>>> 43a4fd539791b3b4e2470fd5212c5307a9f0b911
 linha adicionada por lorrany 
+=======
+linha adicionada por eloisi 
+>>>>>>> c9aa5b5340554fe74db1644b29a42708ed9a2416
